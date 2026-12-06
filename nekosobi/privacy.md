@@ -50,8 +50,9 @@ this in your device settings.
 
 ## Deleting your information
 
-You can delete cats and their photos in the app. Uninstalling the app
-removes everything it stored on your device.
+You can delete cats and their photos in the app, or remove all cats,
+photos and play history at once with **Settings › Erase all data**.
+Uninstalling the app removes everything it stored on your device.
 
 ## Children
 
